@@ -1,0 +1,4 @@
+pi(1e8) = 5761455 (standard 5761455)
+pi(5e8) = 26355867 (standard 26355867)
+full next_prime adjacency check over p_1..p_30000001: mismatches = 0 100.6s
+max p_k/(2k^2) for k>=6: 0.18055555555555555

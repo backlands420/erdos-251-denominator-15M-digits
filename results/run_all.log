@@ -1,0 +1,53 @@
+sieved first 30000001 primes in 1.5s; p_K = 573259433
+p_(10^6) = 15485863 (expected 15485863) True
+p_(10^7) = 179424673 (expected 179424673) True
+prime table spot checks (is_prime on 22000 entries, next_prime adjacency on 2000) ok
+N=66500: A_N numpy-limb method (0.0s) == binary splitting (0.0s): True
+  [reduce] 19297 partial quotients in 0.0s; remainder bits 33334,33331
+N = 66500
+  p_(N+1) = 834571
+  q_min digits = 10004
+  first20 = 71364913553098073984
+  last20  = 37645606155679084776
+  sha256[:16] = 7d0683df3dcc22ad
+  bits(q_min) = 33233
+  found as: convergent p_19337/q_19337; 40 single Euclid steps scanned after the jump
+  CERTIFIED: Farey parents a1/b1 < L <= a/b <= U < a2/b2, a2*b1-a1*b2=1, a=a1+a2, b=b1+b2 (bits b1=33232, b2=33229)
+  times: A_N 0.0s, reduce 0.0s, scan+cert 0.0s, digits 0.0s, total 0.0s
+N=1000000: A_N numpy-limb method (0.0s) == binary splitting (0.1s): True
+  [reduce] 292216 partial quotients in 0.2s; remainder bits 500086,500085
+N = 1000000
+  p_(N+1) = 15485867
+  q_min digits = 150509
+  first20 = 76198913700563698562
+  last20  = 29369979034124135108
+  sha256[:16] = 9d4ab3952bce1b78
+  bits(q_min) = 499980
+  found as: convergent p_292249/q_292249; 33 single Euclid steps scanned after the jump
+  CERTIFIED: Farey parents a1/b1 < L <= a/b <= U < a2/b2, a2*b1-a1*b2=1, a=a1+a2, b=b1+b2 (bits b1=499976, b2=499980)
+  times: A_N 0.0s, reduce 0.2s, scan+cert 0.1s, digits 0.0s, total 0.4s
+N=10000000: A_N numpy-limb method (0.1s) == binary splitting (1.4s): True
+  [reduce] 2922508 partial quotients in 3.1s; remainder bits 5000089,5000088
+N = 10000000
+  p_(N+1) = 179424691
+  q_min digits = 1505144
+  first20 = 20019878748853043185
+  last20  = 81044115554363078397
+  sha256[:16] = f979a5e49ced8015
+  bits(q_min) = 4999978
+  found as: convergent p_2922551/q_2922551; 43 single Euclid steps scanned after the jump
+  CERTIFIED: Farey parents a1/b1 < L <= a/b <= U < a2/b2, a2*b1-a1*b2=1, a=a1+a2, b=b1+b2 (bits b1=4999978, b2=4999975)
+  times: A_N 0.1s, reduce 3.1s, scan+cert 2.4s, digits 0.1s, total 5.7s
+N=30000000: A_N numpy-limb method (0.3s) == binary splitting (3.8s): True
+  [reduce] 8763564 partial quotients in 10.9s; remainder bits 15000096,15000090
+N = 30000000
+  p_(N+1) = 573259433
+  q_min digits = 4515443
+  first20 = 15077367962989700539
+  last20  = 84562237727878060399
+  sha256[:16] = 46c5d8fb9c5a77fb
+  bits(q_min) = 14999975
+  found as: convergent p_8763607/q_8763607; 43 single Euclid steps scanned after the jump
+  CERTIFIED: Farey parents a1/b1 < L <= a/b <= U < a2/b2, a2*b1-a1*b2=1, a=a1+a2, b=b1+b2 (bits b1=14999973, b2=14999974)
+  times: A_N 0.3s, reduce 10.9s, scan+cert 9.0s, digits 0.5s, total 20.6s
+ALL DONE total 34.2s
